@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Delete resource &apos;F401_rtos2_TP_2/src.zip&apos;" deleteContents="false" description="Delete resource &apos;F401_rtos2_TP_2/src.zip&apos;" element1="/F401_rtos2_TP_2/src.zip" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="1" stamp="1700357823588"/>
+</session>

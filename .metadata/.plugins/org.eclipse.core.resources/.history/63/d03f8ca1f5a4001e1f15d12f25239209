@@ -1,0 +1,38 @@
+/*
+ * app.c
+ *
+ *  Created on: Dec 17, 2023
+ *      Author: z002m07j
+ */
+#include <driver_i2s.h>
+#include <stdio.h>
+#include <stdint.h>
+#include <stdbool.h>
+#include <string.h>
+
+#include "main.h"
+
+
+/********************** macros and definitions *******************************/
+
+/********************** internal data declaration ****************************/
+
+/********************** internal functions declaration ***********************/
+
+/********************** internal data definition *****************************/
+
+
+
+/********************** external data definition *****************************/
+
+/********************** internal functions definition ************************/
+
+
+
+/********************** external functions definition ************************/
+
+
+
+/********************** end of file ******************************************/
+
+

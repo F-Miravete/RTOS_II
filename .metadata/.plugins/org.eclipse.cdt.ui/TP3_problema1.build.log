@@ -1,0 +1,10 @@
+12:26:16 **** Incremental Build of configuration Debug for project TP3_problema1 ****
+make -j12 all 
+arm-none-eabi-size   TP3_problema1.elf 
+   text	   data	    bss	    dec	    hex	filename
+  30176	    188	  21404	  51768	   ca38	TP3_problema1.elf
+Finished building: default.size.stdout
+ 
+
+12:26:16 Build Finished. 0 errors, 0 warnings. (took 680ms)
+

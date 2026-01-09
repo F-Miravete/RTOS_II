@@ -1,0 +1,6 @@
+../src/task/src/task_fsm.c:25:6:task_fsm	12
+../src/task/src/task_fsm.c:77:13:fsm_button_pressed_action	7
+../src/task/src/task_fsm.c:118:13:fsm_button_released_action	1
+../src/task/src/task_fsm.c:123:13:fsm_timeout_action	6
+../src/task/src/task_fsm.c:159:12:add_to_memory	2
+../src/task/src/task_fsm.c:170:12:get_from_memory	2

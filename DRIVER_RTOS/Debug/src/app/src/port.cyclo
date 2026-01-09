@@ -1,0 +1,8 @@
+../src/app/src/port.c:26:6:portI2S2_Init	2
+../src/app/src/port.c:56:6:portI2S2_DeInit	1
+../src/app/src/port.c:67:6:portI2S3_Init	2
+../src/app/src/port.c:96:6:portI2S3_DeInit	1
+../src/app/src/port.c:107:6:HAL_I2S_RxCpltCallback	1
+../src/app/src/port.c:119:6:HAL_I2S_TxCpltCallback	1
+../src/app/src/port.c:130:6:portI2S_Receive	3
+../src/app/src/port.c:163:6:portI2S_Transmit	3

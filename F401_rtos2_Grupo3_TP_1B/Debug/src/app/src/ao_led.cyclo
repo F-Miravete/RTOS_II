@@ -1,0 +1,5 @@
+../src/app/src/ao_led.c:72:13:task_green_led	3
+../src/app/src/ao_led.c:91:13:task_red_led	3
+../src/app/src/ao_led.c:113:6:ao_led_send	4
+../src/app/src/ao_led.c:132:6:ao_green_led_init	3
+../src/app/src/ao_led.c:154:6:ao_red_led_init	3

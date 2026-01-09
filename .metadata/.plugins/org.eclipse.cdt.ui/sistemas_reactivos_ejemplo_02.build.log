@@ -1,0 +1,10 @@
+07:51:04 **** Build of configuration Debug for project sistemas_reactivos_ejemplo_02 ****
+make -j12 all 
+arm-none-eabi-size   sistemas_reactivos_ejemplo_02.elf 
+   text	   data	    bss	    dec	    hex	filename
+  29196	    188	  20924	  50308	   c484	sistemas_reactivos_ejemplo_02.elf
+Finished building: default.size.stdout
+ 
+
+07:51:05 Build Finished. 0 errors, 0 warnings. (took 662ms)
+

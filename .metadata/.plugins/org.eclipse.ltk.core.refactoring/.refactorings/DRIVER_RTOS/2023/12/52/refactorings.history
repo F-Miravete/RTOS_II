@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">&#x0A;<refactoring comment="Rename resource &apos;DRIVER/src/app/inc/driver_spi.h&apos; to &apos;driver_i2s.h&apos;" description="Rename resource &apos;driver_spi.h&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/app/inc/driver_spi.h" name="driver_i2s.h" stamp="1703594009406" updateReferences="true"/>&#x0A;<refactoring comment="Rename resource &apos;DRIVER/src/app/src/driver_spi.c&apos; to &apos;driver_i2s.c&apos;" description="Rename resource &apos;driver_spi.c&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/app/src/driver_spi.c" name="driver_i2s.c" stamp="1703594051837" updateReferences="true"/>
+</session>

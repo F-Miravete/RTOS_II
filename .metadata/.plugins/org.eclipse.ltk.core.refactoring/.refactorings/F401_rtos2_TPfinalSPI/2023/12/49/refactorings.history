@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;F401_rtos2_TPfinalSPI/F401_rtos2_TP_2A.ioc&apos; to &apos;F401_rtos2_TPfinalSPI.ioc&apos;" description="Rename resource &apos;F401_rtos2_TP_2A.ioc&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="F401_rtos2_TP_2A.ioc" name="F401_rtos2_TPfinalSPI.ioc" stamp="1702037039676" updateReferences="true"/>
+</session>

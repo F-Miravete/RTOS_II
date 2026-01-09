@@ -1,0 +1,36 @@
+/*
+ * driver_spi.h
+ *
+ *  Created on: Dec 10, 2023
+ *      Author: z002m07j
+ */
+
+#ifndef APP_INC_DRIVER_I2S_H_
+#define APP_INC_DRIVER_I2S_H_
+
+#define RX_BUFFER_SIZE 16
+#define TX_BUFFER_SIZE 16
+
+typedef struct
+{
+  uint8_t buffer[RX_BUFFER_SIZE];
+  size_t len;
+  bool busy;
+} bufferRX_t;
+
+typedef struct
+{
+  uint8_t buffer[TX_BUFFER_SIZE];
+  size_t len;
+  bool busy;
+} bufferTX_t;
+
+bool bufferTX_Init(void);
+
+bool bufferRX_Init(void);
+
+bool bufferTX_Write(uint8_t *pData, uint16_t len);
+
+bool bufferRX_Read(uint8_t *pData, uint16_t len);
+
+#endif /* APP_INC_DRIVER_I2S_H_ */

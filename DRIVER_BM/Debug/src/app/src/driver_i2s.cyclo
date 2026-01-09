@@ -1,0 +1,4 @@
+../src/app/src/driver_i2s.c:22:6:I2S_Init	2
+../src/app/src/driver_i2s.c:50:6:HAL_I2S_RxCpltCallback	1
+../src/app/src/driver_i2s.c:55:6:getFlagNewData	2
+../src/app/src/driver_i2s.c:65:6:I2S_Receive	1

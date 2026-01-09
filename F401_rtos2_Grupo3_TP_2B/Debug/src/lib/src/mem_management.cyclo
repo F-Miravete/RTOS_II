@@ -1,0 +1,5 @@
+../src/lib/src/mem_management.c:25:6:mem_management_init	5
+../src/lib/src/mem_management.c:52:20:mem_assing_new_memory_block	3
+../src/lib/src/mem_management.c:74:6:mem_free_memory_block	1
+../src/lib/src/mem_management.c:88:12:add_to_my_memory_block	8
+../src/lib/src/mem_management.c:131:12:get_from_muy_memory_block	8

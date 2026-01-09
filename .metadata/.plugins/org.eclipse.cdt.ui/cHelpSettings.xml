@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<cHelpSettings>
+        
+    <project name="F401_rtos2_TP_1">
+                
+        <provider id="org.eclipse.cdt.ui.provider1"/>
+            
+    </project>
+    
+    <project name="DRIVER">
+        <provider id="org.eclipse.cdt.ui.provider1"/>
+    </project>
+</cHelpSettings>

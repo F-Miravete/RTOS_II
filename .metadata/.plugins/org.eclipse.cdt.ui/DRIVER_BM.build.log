@@ -1,0 +1,10 @@
+21:26:50 **** Incremental Build of configuration Debug for project DRIVER_BM ****
+make -j12 all 
+arm-none-eabi-size  DRIVER_BM.elf 
+   text	   data	    bss	    dec	    hex	filename
+  14304	     20	   2116	  16440	   4038	DRIVER_BM.elf
+Finished building: default.size.stdout
+ 
+
+21:26:50 Build Finished. 0 errors, 0 warnings. (took 392ms)
+

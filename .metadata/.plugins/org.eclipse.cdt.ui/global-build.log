@@ -1,0 +1,514 @@
+16:11:32 **** Build of configuration Debug for project DRIVER_BM ****
+make -j12 all 
+arm-none-eabi-gcc "../src/app/src/app.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F401xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"C:/Users/z002m07j/git/repository/RTOS_II/DRIVER_BM/src/app/inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"src/app/src/app.d" -MT"src/app/src/app.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "src/app/src/app.o"
+arm-none-eabi-gcc "../src/app/src/driver_i2s.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F401xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"C:/Users/z002m07j/git/repository/RTOS_II/DRIVER_BM/src/app/inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"src/app/src/driver_i2s.d" -MT"src/app/src/driver_i2s.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "src/app/src/driver_i2s.o"
+arm-none-eabi-gcc "../src/app/src/port.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F401xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"C:/Users/z002m07j/git/repository/RTOS_II/DRIVER_BM/src/app/inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"src/app/src/port.d" -MT"src/app/src/port.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "src/app/src/port.o"
+arm-none-eabi-gcc "../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F401xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"C:/Users/z002m07j/git/repository/RTOS_II/DRIVER_BM/src/app/inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.d" -MT"Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.o"
+arm-none-eabi-gcc "../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F401xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"C:/Users/z002m07j/git/repository/RTOS_II/DRIVER_BM/src/app/inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.d" -MT"Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.o"
+arm-none-eabi-gcc "../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F401xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"C:/Users/z002m07j/git/repository/RTOS_II/DRIVER_BM/src/app/inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.d" -MT"Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.o"
+arm-none-eabi-gcc "../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F401xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"C:/Users/z002m07j/git/repository/RTOS_II/DRIVER_BM/src/app/inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.d" -MT"Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.o"
+arm-none-eabi-gcc "../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F401xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"C:/Users/z002m07j/git/repository/RTOS_II/DRIVER_BM/src/app/inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.d" -MT"Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.o"
+arm-none-eabi-gcc "../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F401xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"C:/Users/z002m07j/git/repository/RTOS_II/DRIVER_BM/src/app/inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.d" -MT"Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.o"
+arm-none-eabi-gcc "../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F401xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"C:/Users/z002m07j/git/repository/RTOS_II/DRIVER_BM/src/app/inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.d" -MT"Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.o"
+arm-none-eabi-gcc "../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F401xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"C:/Users/z002m07j/git/repository/RTOS_II/DRIVER_BM/src/app/inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.d" -MT"Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.o"
+arm-none-eabi-gcc "../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F401xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"C:/Users/z002m07j/git/repository/RTOS_II/DRIVER_BM/src/app/inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.d" -MT"Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.o"
+../src/app/src/port.c: In function 'HAL_I2S_RxCpltCallback':
+../src/app/src/port.c:110:3: warning: implicit declaration of function 'bufferRX_SetFlagNewData' [-Wimplicit-function-declaration]
+  110 |   bufferRX_SetFlagNewData();
+      |   ^~~~~~~~~~~~~~~~~~~~~~~
+../src/app/src/port.c: In function 'portI2S_Transmit':
+../src/app/src/port.c:168:64: warning: passing argument 2 of 'HAL_I2S_Transmit_IT' from incompatible pointer type [-Wincompatible-pointer-types]
+  168 |         HAL_StatusTypeDef status = HAL_I2S_Transmit_IT(&hi2s3, pData, len);
+      |                                                                ^~~~~
+      |                                                                |
+      |                                                                uint32_t * {aka long unsigned int *}
+In file included from ../Core/Inc/stm32f4xx_hal_conf.h:371,
+                 from ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h:29,
+                 from ../Core/Inc/main.h:30,
+                 from ../src/app/src/port.c:12:
+../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_i2s.h:473:74: note: expected 'uint16_t *' {aka 'short unsigned int *'} but argument is of type 'uint32_t *' {aka 'long unsigned int *'}
+  473 | HAL_StatusTypeDef HAL_I2S_Transmit_IT(I2S_HandleTypeDef *hi2s, uint16_t *pData, uint16_t Size);
+      |                                                                ~~~~~~~~~~^~~~~
+arm-none-eabi-gcc "../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F401xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"C:/Users/z002m07j/git/repository/RTOS_II/DRIVER_BM/src/app/inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s.d" -MT"Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s.o"
+arm-none-eabi-gcc "../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s_ex.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F401xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"C:/Users/z002m07j/git/repository/RTOS_II/DRIVER_BM/src/app/inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s_ex.d" -MT"Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s_ex.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s_ex.o"
+arm-none-eabi-gcc "../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F401xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"C:/Users/z002m07j/git/repository/RTOS_II/DRIVER_BM/src/app/inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.d" -MT"Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.o"
+arm-none-eabi-gcc "../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F401xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"C:/Users/z002m07j/git/repository/RTOS_II/DRIVER_BM/src/app/inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.d" -MT"Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.o"
+arm-none-eabi-gcc "../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F401xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"C:/Users/z002m07j/git/repository/RTOS_II/DRIVER_BM/src/app/inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.d" -MT"Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.o"
+arm-none-eabi-gcc "../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F401xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"C:/Users/z002m07j/git/repository/RTOS_II/DRIVER_BM/src/app/inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.d" -MT"Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.o"
+arm-none-eabi-gcc "../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F401xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"C:/Users/z002m07j/git/repository/RTOS_II/DRIVER_BM/src/app/inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.d" -MT"Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.o"
+arm-none-eabi-gcc "../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F401xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"C:/Users/z002m07j/git/repository/RTOS_II/DRIVER_BM/src/app/inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.d" -MT"Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.o"
+arm-none-eabi-gcc "../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F401xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"C:/Users/z002m07j/git/repository/RTOS_II/DRIVER_BM/src/app/inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.d" -MT"Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.o"
+arm-none-eabi-gcc -mcpu=cortex-m4 -g3 -DDEBUG -c -I"C:/Users/z002m07j/git/repository/RTOS_II/DRIVER_BM/src/app/inc" -x assembler-with-cpp -MMD -MP -MF"Core/Startup/startup_stm32f401retx.d" -MT"Core/Startup/startup_stm32f401retx.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Startup/startup_stm32f401retx.o" "../Core/Startup/startup_stm32f401retx.s"
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F401xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"C:/Users/z002m07j/git/repository/RTOS_II/DRIVER_BM/src/app/inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc "../Core/Src/stm32f4xx_hal_msp.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F401xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"C:/Users/z002m07j/git/repository/RTOS_II/DRIVER_BM/src/app/inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/stm32f4xx_hal_msp.d" -MT"Core/Src/stm32f4xx_hal_msp.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/stm32f4xx_hal_msp.o"
+arm-none-eabi-gcc "../Core/Src/stm32f4xx_it.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F401xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"C:/Users/z002m07j/git/repository/RTOS_II/DRIVER_BM/src/app/inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/stm32f4xx_it.d" -MT"Core/Src/stm32f4xx_it.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/stm32f4xx_it.o"
+arm-none-eabi-gcc "../Core/Src/syscalls.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F401xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"C:/Users/z002m07j/git/repository/RTOS_II/DRIVER_BM/src/app/inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/syscalls.d" -MT"Core/Src/syscalls.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/syscalls.o"
+arm-none-eabi-gcc "../Core/Src/sysmem.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F401xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"C:/Users/z002m07j/git/repository/RTOS_II/DRIVER_BM/src/app/inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/sysmem.d" -MT"Core/Src/sysmem.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/sysmem.o"
+arm-none-eabi-gcc "../Core/Src/system_stm32f4xx.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F401xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"C:/Users/z002m07j/git/repository/RTOS_II/DRIVER_BM/src/app/inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/system_stm32f4xx.d" -MT"Core/Src/system_stm32f4xx.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/system_stm32f4xx.o"
+../Core/Src/main.c:194:3: warning: "/*" within comment [-Wcomment]
+  194 |   /* USER CODE BEGIN I2S2_Init 0 */
+      |    
+../Core/Src/main.c:214:3: warning: "/*" within comment [-Wcomment]
+  214 |   /* USER CODE BEGIN I2S2_Init 2 */
+      |    
+../Core/Src/main.c:229:3: warning: "/*" within comment [-Wcomment]
+  229 |   /* USER CODE BEGIN I2S3_Init 0 */
+      |    
+../Core/Src/main.c:249:3: warning: "/*" within comment [-Wcomment]
+  249 |   /* USER CODE BEGIN I2S3_Init 2 */
+      |    
+../Core/Src/main.c:57:13: warning: 'MX_I2S2_Init' declared 'static' but never defined [-Wunused-function]
+   57 | static void MX_I2S2_Init(void);
+      |             ^~~~~~~~~~~~
+../Core/Src/main.c:58:13: warning: 'MX_I2S3_Init' declared 'static' but never defined [-Wunused-function]
+   58 | static void MX_I2S3_Init(void);
+      |             ^~~~~~~~~~~~
+arm-none-eabi-gcc -o "DRIVER_BM.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\z002m07j\git\repository\RTOS_II\DRIVER_BM\STM32F401RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="DRIVER_BM.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: DRIVER_BM.elf
+ 
+arm-none-eabi-size  DRIVER_BM.elf 
+arm-none-eabi-objdump -h -S DRIVER_BM.elf  > "DRIVER_BM.list"
+   text	   data	    bss	    dec	    hex	filename
+  14616	     24	   2736	  17376	   43e0	DRIVER_BM.elf
+Finished building: default.size.stdout
+ 
+Finished building: DRIVER_BM.list
+ 
+16:11:40 **** Incremental Build of configuration Debug for project DRIVER_BM ****
+make -j12 all 
+arm-none-eabi-size  DRIVER_BM.elf 
+   text	   data	    bss	    dec	    hex	filename
+  14616	     24	   2736	  17376	   43e0	DRIVER_BM.elf
+Finished building: default.size.stdout
+ 
+16:13:27 **** Incremental Build of configuration Debug for project DRIVER_BM ****
+make -j12 all 
+arm-none-eabi-size  DRIVER_BM.elf 
+   text	   data	    bss	    dec	    hex	filename
+  14616	     24	   2736	  17376	   43e0	DRIVER_BM.elf
+Finished building: default.size.stdout
+ 
+18:54:50 **** Incremental Build of configuration Debug for project DRIVER_BM ****
+make -j12 all 
+arm-none-eabi-gcc "../src/app/src/driver_i2s.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F401xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"C:/Users/z002m07j/git/repository/RTOS_II/DRIVER_BM/src/app/inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"src/app/src/driver_i2s.d" -MT"src/app/src/driver_i2s.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "src/app/src/driver_i2s.o"
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F401xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"C:/Users/z002m07j/git/repository/RTOS_II/DRIVER_BM/src/app/inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+In file included from ../Core/Src/main.c:24:
+C:/Users/z002m07j/git/repository/RTOS_II/DRIVER_BM/src/app/inc/driver_i2s.h:14:1: error: unknown type name 'bool'
+   14 | bool I2S_Init(void);
+      | ^~~~
+C:/Users/z002m07j/git/repository/RTOS_II/DRIVER_BM/src/app/inc/driver_i2s.h:1:1: note: 'bool' is defined in header '<stdbool.h>'; did you forget to '#include <stdbool.h>'?
+  +++ |+#include <stdbool.h>
+    1 | /*
+C:/Users/z002m07j/git/repository/RTOS_II/DRIVER_BM/src/app/inc/driver_i2s.h:15:1: error: unknown type name 'bool'
+   15 | bool getFlagNewData(void);
+      | ^~~~
+C:/Users/z002m07j/git/repository/RTOS_II/DRIVER_BM/src/app/inc/driver_i2s.h:15:1: note: 'bool' is defined in header '<stdbool.h>'; did you forget to '#include <stdbool.h>'?
+../Core/Src/main.c:49:17: warning: 'dataIN' defined but not used [-Wunused-variable]
+   49 | static uint32_t dataIN[RX_BUFFER_SIZE];
+      |                 ^~~~~~
+make: *** [Core/Src/subdir.mk:34: Core/Src/main.o] Error 1
+make: *** Waiting for unfinished jobs....
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+18:55:36 **** Incremental Build of configuration Debug for project DRIVER_BM ****
+make -j12 all 
+arm-none-eabi-gcc "../src/app/src/driver_i2s.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F401xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"C:/Users/z002m07j/git/repository/RTOS_II/DRIVER_BM/src/app/inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"src/app/src/driver_i2s.d" -MT"src/app/src/driver_i2s.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "src/app/src/driver_i2s.o"
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F401xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"C:/Users/z002m07j/git/repository/RTOS_II/DRIVER_BM/src/app/inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c:49:17: warning: 'dataIN' defined but not used [-Wunused-variable]
+   49 | static uint32_t dataIN[RX_BUFFER_SIZE];
+      |                 ^~~~~~
+arm-none-eabi-gcc -o "DRIVER_BM.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\z002m07j\git\repository\RTOS_II\DRIVER_BM\STM32F401RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="DRIVER_BM.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: DRIVER_BM.elf
+ 
+arm-none-eabi-size  DRIVER_BM.elf 
+arm-none-eabi-objdump -h -S DRIVER_BM.elf  > "DRIVER_BM.list"
+   text	   data	    bss	    dec	    hex	filename
+  14476	     20	   2188	  16684	   412c	DRIVER_BM.elf
+Finished building: default.size.stdout
+ 
+Finished building: DRIVER_BM.list
+ 
+18:55:48 **** Incremental Build of configuration Debug for project DRIVER_BM ****
+make -j12 all 
+arm-none-eabi-size  DRIVER_BM.elf 
+   text	   data	    bss	    dec	    hex	filename
+  14476	     20	   2188	  16684	   412c	DRIVER_BM.elf
+Finished building: default.size.stdout
+ 
+18:57:51 **** Incremental Build of configuration Debug for project DRIVER_BM ****
+make -j12 all 
+arm-none-eabi-size  DRIVER_BM.elf 
+   text	   data	    bss	    dec	    hex	filename
+  14476	     20	   2188	  16684	   412c	DRIVER_BM.elf
+Finished building: default.size.stdout
+ 
+18:58:20 **** Incremental Build of configuration Debug for project DRIVER_BM ****
+make -j12 all 
+arm-none-eabi-size  DRIVER_BM.elf 
+   text	   data	    bss	    dec	    hex	filename
+  14476	     20	   2188	  16684	   412c	DRIVER_BM.elf
+Finished building: default.size.stdout
+ 
+19:01:37 **** Incremental Build of configuration Debug for project DRIVER_BM ****
+make -j12 all 
+arm-none-eabi-gcc "../src/app/src/driver_i2s.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F401xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"C:/Users/z002m07j/git/repository/RTOS_II/DRIVER_BM/src/app/inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"src/app/src/driver_i2s.d" -MT"src/app/src/driver_i2s.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "src/app/src/driver_i2s.o"
+arm-none-eabi-gcc -o "DRIVER_BM.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\z002m07j\git\repository\RTOS_II\DRIVER_BM\STM32F401RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="DRIVER_BM.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: DRIVER_BM.elf
+ 
+arm-none-eabi-size  DRIVER_BM.elf 
+arm-none-eabi-objdump -h -S DRIVER_BM.elf  > "DRIVER_BM.list"
+   text	   data	    bss	    dec	    hex	filename
+  14476	     20	   2188	  16684	   412c	DRIVER_BM.elf
+Finished building: default.size.stdout
+ 
+Finished building: DRIVER_BM.list
+ 
+19:01:42 **** Incremental Build of configuration Debug for project DRIVER_BM ****
+make -j12 all 
+arm-none-eabi-size  DRIVER_BM.elf 
+   text	   data	    bss	    dec	    hex	filename
+  14476	     20	   2188	  16684	   412c	DRIVER_BM.elf
+Finished building: default.size.stdout
+ 
+19:06:41 **** Incremental Build of configuration Debug for project DRIVER_BM ****
+make -j12 all 
+arm-none-eabi-gcc "../src/app/src/driver_i2s.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F401xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"C:/Users/z002m07j/git/repository/RTOS_II/DRIVER_BM/src/app/inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"src/app/src/driver_i2s.d" -MT"src/app/src/driver_i2s.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "src/app/src/driver_i2s.o"
+../src/app/src/driver_i2s.c: In function 'I2S_Init':
+../src/app/src/driver_i2s.c:45:1: warning: control reaches end of non-void function [-Wreturn-type]
+   45 | }
+      | ^
+arm-none-eabi-gcc -o "DRIVER_BM.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\z002m07j\git\repository\RTOS_II\DRIVER_BM\STM32F401RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="DRIVER_BM.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: DRIVER_BM.elf
+ 
+arm-none-eabi-size  DRIVER_BM.elf 
+arm-none-eabi-objdump -h -S DRIVER_BM.elf  > "DRIVER_BM.list"
+   text	   data	    bss	    dec	    hex	filename
+  14508	     20	   2188	  16716	   414c	DRIVER_BM.elf
+Finished building: default.size.stdout
+ 
+Finished building: DRIVER_BM.list
+ 
+19:06:43 **** Incremental Build of configuration Debug for project DRIVER_RTOS ****
+make -j12 all 
+arm-none-eabi-size  DRIVER_RTOS.elf 
+   text	   data	    bss	    dec	    hex	filename
+  25460	     24	  20472	  45956	   b384	DRIVER_RTOS.elf
+Finished building: default.size.stdout
+ 
+19:06:47 **** Incremental Build of configuration Debug for project DRIVER_BM ****
+make -j12 all 
+arm-none-eabi-size  DRIVER_BM.elf 
+   text	   data	    bss	    dec	    hex	filename
+  14508	     20	   2188	  16716	   414c	DRIVER_BM.elf
+Finished building: default.size.stdout
+ 
+19:08:42 **** Incremental Build of configuration Debug for project DRIVER_BM ****
+make -j12 all 
+arm-none-eabi-gcc "../src/app/src/driver_i2s.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F401xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"C:/Users/z002m07j/git/repository/RTOS_II/DRIVER_BM/src/app/inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"src/app/src/driver_i2s.d" -MT"src/app/src/driver_i2s.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "src/app/src/driver_i2s.o"
+../src/app/src/driver_i2s.c: In function 'I2S_Init':
+../src/app/src/driver_i2s.c:46:1: warning: control reaches end of non-void function [-Wreturn-type]
+   46 | }
+      | ^
+arm-none-eabi-gcc -o "DRIVER_BM.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\z002m07j\git\repository\RTOS_II\DRIVER_BM\STM32F401RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="DRIVER_BM.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: DRIVER_BM.elf
+ 
+arm-none-eabi-size  DRIVER_BM.elf 
+arm-none-eabi-objdump -h -S DRIVER_BM.elf  > "DRIVER_BM.list"
+   text	   data	    bss	    dec	    hex	filename
+  14512	     20	   2188	  16720	   4150	DRIVER_BM.elf
+Finished building: default.size.stdout
+ 
+Finished building: DRIVER_BM.list
+ 
+19:08:44 **** Incremental Build of configuration Debug for project DRIVER_RTOS ****
+make -j12 all 
+arm-none-eabi-size  DRIVER_RTOS.elf 
+   text	   data	    bss	    dec	    hex	filename
+  25460	     24	  20472	  45956	   b384	DRIVER_RTOS.elf
+Finished building: default.size.stdout
+ 
+19:08:52 **** Incremental Build of configuration Debug for project DRIVER_BM ****
+make -j12 all 
+arm-none-eabi-size  DRIVER_BM.elf 
+   text	   data	    bss	    dec	    hex	filename
+  14512	     20	   2188	  16720	   4150	DRIVER_BM.elf
+Finished building: default.size.stdout
+ 
+19:11:10 **** Incremental Build of configuration Debug for project DRIVER_BM ****
+make -j12 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F401xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"C:/Users/z002m07j/git/repository/RTOS_II/DRIVER_BM/src/app/inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc "../Core/Src/stm32f4xx_hal_msp.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F401xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"C:/Users/z002m07j/git/repository/RTOS_II/DRIVER_BM/src/app/inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/stm32f4xx_hal_msp.d" -MT"Core/Src/stm32f4xx_hal_msp.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/stm32f4xx_hal_msp.o"
+arm-none-eabi-gcc "../Core/Src/stm32f4xx_it.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F401xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"C:/Users/z002m07j/git/repository/RTOS_II/DRIVER_BM/src/app/inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/stm32f4xx_it.d" -MT"Core/Src/stm32f4xx_it.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/stm32f4xx_it.o"
+../Core/Src/main.c:48:17: warning: 'dataIN' defined but not used [-Wunused-variable]
+   48 | static uint32_t dataIN[RX_BUFFER_SIZE];
+      |                 ^~~~~~
+arm-none-eabi-gcc -o "DRIVER_BM.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\z002m07j\git\repository\RTOS_II\DRIVER_BM\STM32F401RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="DRIVER_BM.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: DRIVER_BM.elf
+ 
+arm-none-eabi-size  DRIVER_BM.elf 
+arm-none-eabi-objdump -h -S DRIVER_BM.elf  > "DRIVER_BM.list"
+   text	   data	    bss	    dec	    hex	filename
+  14080	     20	   2116	  16216	   3f58	DRIVER_BM.elf
+Finished building: default.size.stdout
+ 
+Finished building: DRIVER_BM.list
+ 
+19:13:44 **** Incremental Build of configuration Debug for project DRIVER_BM ****
+make -j12 all 
+arm-none-eabi-gcc "../src/app/src/driver_i2s.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F401xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"C:/Users/z002m07j/git/repository/RTOS_II/DRIVER_BM/src/app/inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"src/app/src/driver_i2s.d" -MT"src/app/src/driver_i2s.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "src/app/src/driver_i2s.o"
+../src/app/src/driver_i2s.c: In function 'I2S_Init':
+../src/app/src/driver_i2s.c:27:46: warning: passing argument 2 of 'HAL_I2S_Receive_IT' from incompatible pointer type [-Wincompatible-pointer-types]
+   27 |   statusInitI2S = HAL_I2S_Receive_IT(&hi2s2, buffer, len);
+      |                                              ^~~~~~
+      |                                              |
+      |                                              uint32_t * {aka long unsigned int *}
+In file included from ../Core/Inc/stm32f4xx_hal_conf.h:371,
+                 from ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h:29,
+                 from ../Core/Inc/main.h:30,
+                 from ../src/app/src/driver_i2s.c:12:
+../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_i2s.h:474:73: note: expected 'uint16_t *' {aka 'short unsigned int *'} but argument is of type 'uint32_t *' {aka 'long unsigned int *'}
+  474 | HAL_StatusTypeDef HAL_I2S_Receive_IT(I2S_HandleTypeDef *hi2s, uint16_t *pData, uint16_t Size);
+      |                                                               ~~~~~~~~~~^~~~~
+../src/app/src/driver_i2s.c:46:1: warning: control reaches end of non-void function [-Wreturn-type]
+   46 | }
+      | ^
+arm-none-eabi-gcc -o "DRIVER_BM.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\z002m07j\git\repository\RTOS_II\DRIVER_BM\STM32F401RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="DRIVER_BM.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: DRIVER_BM.elf
+ 
+arm-none-eabi-size  DRIVER_BM.elf 
+arm-none-eabi-objdump -h -S DRIVER_BM.elf  > "DRIVER_BM.list"
+   text	   data	    bss	    dec	    hex	filename
+  14080	     20	   2116	  16216	   3f58	DRIVER_BM.elf
+Finished building: default.size.stdout
+ 
+Finished building: DRIVER_BM.list
+ 
+19:13:46 **** Incremental Build of configuration Debug for project DRIVER_RTOS ****
+make -j12 all 
+arm-none-eabi-size  DRIVER_RTOS.elf 
+   text	   data	    bss	    dec	    hex	filename
+  25460	     24	  20472	  45956	   b384	DRIVER_RTOS.elf
+Finished building: default.size.stdout
+ 
+19:13:50 **** Incremental Build of configuration Debug for project DRIVER_BM ****
+make -j12 all 
+arm-none-eabi-size  DRIVER_BM.elf 
+   text	   data	    bss	    dec	    hex	filename
+  14080	     20	   2116	  16216	   3f58	DRIVER_BM.elf
+Finished building: default.size.stdout
+ 
+19:22:50 **** Incremental Build of configuration Debug for project DRIVER_BM ****
+make -j12 all 
+arm-none-eabi-size  DRIVER_BM.elf 
+   text	   data	    bss	    dec	    hex	filename
+  14080	     20	   2116	  16216	   3f58	DRIVER_BM.elf
+Finished building: default.size.stdout
+ 
+19:25:12 **** Incremental Build of configuration Debug for project DRIVER_BM ****
+make -j12 all 
+arm-none-eabi-gcc "../src/app/src/driver_i2s.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F401xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"C:/Users/z002m07j/git/repository/RTOS_II/DRIVER_BM/src/app/inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"src/app/src/driver_i2s.d" -MT"src/app/src/driver_i2s.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "src/app/src/driver_i2s.o"
+../src/app/src/driver_i2s.c: In function 'I2S_Init':
+../src/app/src/driver_i2s.c:28:46: warning: passing argument 2 of 'HAL_I2S_Receive_IT' from incompatible pointer type [-Wincompatible-pointer-types]
+   28 |   statusInitI2S = HAL_I2S_Receive_IT(&hi2s2, buffer, len);
+      |                                              ^~~~~~
+      |                                              |
+      |                                              uint32_t * {aka long unsigned int *}
+In file included from ../Core/Inc/stm32f4xx_hal_conf.h:371,
+                 from ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h:29,
+                 from ../Core/Inc/main.h:30,
+                 from ../src/app/src/driver_i2s.c:12:
+../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_i2s.h:474:73: note: expected 'uint16_t *' {aka 'short unsigned int *'} but argument is of type 'uint32_t *' {aka 'long unsigned int *'}
+  474 | HAL_StatusTypeDef HAL_I2S_Receive_IT(I2S_HandleTypeDef *hi2s, uint16_t *pData, uint16_t Size);
+      |                                                               ~~~~~~~~~~^~~~~
+../src/app/src/driver_i2s.c:47:1: warning: control reaches end of non-void function [-Wreturn-type]
+   47 | }
+      | ^
+arm-none-eabi-gcc -o "DRIVER_BM.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\z002m07j\git\repository\RTOS_II\DRIVER_BM\STM32F401RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="DRIVER_BM.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: DRIVER_BM.elf
+ 
+arm-none-eabi-size  DRIVER_BM.elf 
+arm-none-eabi-objdump -h -S DRIVER_BM.elf  > "DRIVER_BM.list"
+   text	   data	    bss	    dec	    hex	filename
+  14088	     20	   2116	  16224	   3f60	DRIVER_BM.elf
+Finished building: default.size.stdout
+ 
+Finished building: DRIVER_BM.list
+ 
+19:26:34 **** Incremental Build of configuration Debug for project DRIVER_BM ****
+make -j12 all 
+arm-none-eabi-gcc "../src/app/src/driver_i2s.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F401xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"C:/Users/z002m07j/git/repository/RTOS_II/DRIVER_BM/src/app/inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"src/app/src/driver_i2s.d" -MT"src/app/src/driver_i2s.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "src/app/src/driver_i2s.o"
+../src/app/src/driver_i2s.c: In function 'I2S_Init':
+../src/app/src/driver_i2s.c:28:46: warning: passing argument 2 of 'HAL_I2S_Receive_IT' from incompatible pointer type [-Wincompatible-pointer-types]
+   28 |   statusInitI2S = HAL_I2S_Receive_IT(&hi2s2, buffer, len);
+      |                                              ^~~~~~
+      |                                              |
+      |                                              uint32_t * {aka long unsigned int *}
+In file included from ../Core/Inc/stm32f4xx_hal_conf.h:371,
+                 from ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h:29,
+                 from ../Core/Inc/main.h:30,
+                 from ../src/app/src/driver_i2s.c:12:
+../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_i2s.h:474:73: note: expected 'uint16_t *' {aka 'short unsigned int *'} but argument is of type 'uint32_t *' {aka 'long unsigned int *'}
+  474 | HAL_StatusTypeDef HAL_I2S_Receive_IT(I2S_HandleTypeDef *hi2s, uint16_t *pData, uint16_t Size);
+      |                                                               ~~~~~~~~~~^~~~~
+../src/app/src/driver_i2s.c:48:1: warning: control reaches end of non-void function [-Wreturn-type]
+   48 | }
+      | ^
+arm-none-eabi-gcc -o "DRIVER_BM.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\z002m07j\git\repository\RTOS_II\DRIVER_BM\STM32F401RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="DRIVER_BM.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: DRIVER_BM.elf
+ 
+arm-none-eabi-size  DRIVER_BM.elf 
+arm-none-eabi-objdump -h -S DRIVER_BM.elf  > "DRIVER_BM.list"
+   text	   data	    bss	    dec	    hex	filename
+  14092	     20	   2116	  16228	   3f64	DRIVER_BM.elf
+Finished building: default.size.stdout
+ 
+Finished building: DRIVER_BM.list
+ 
+19:27:34 **** Incremental Build of configuration Debug for project DRIVER_BM ****
+make -j12 all 
+arm-none-eabi-size  DRIVER_BM.elf 
+   text	   data	    bss	    dec	    hex	filename
+  14092	     20	   2116	  16228	   3f64	DRIVER_BM.elf
+Finished building: default.size.stdout
+ 
+19:28:42 **** Incremental Build of configuration Debug for project DRIVER_BM ****
+make -j12 all 
+arm-none-eabi-size  DRIVER_BM.elf 
+   text	   data	    bss	    dec	    hex	filename
+  14092	     20	   2116	  16228	   3f64	DRIVER_BM.elf
+Finished building: default.size.stdout
+ 
+19:29:47 **** Incremental Build of configuration Debug for project DRIVER_BM ****
+make -j12 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F401xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"C:/Users/z002m07j/git/repository/RTOS_II/DRIVER_BM/src/app/inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:105:9: warning: implicit declaration of function 'HAL_delay'; did you mean 'HAL_Delay'? [-Wimplicit-function-declaration]
+  105 |         HAL_delay(1);
+      |         ^~~~~~~~~
+      |         HAL_Delay
+At top level:
+../Core/Src/main.c:48:17: warning: 'dataIN' defined but not used [-Wunused-variable]
+   48 | static uint32_t dataIN[RX_BUFFER_SIZE];
+      |                 ^~~~~~
+arm-none-eabi-gcc -o "DRIVER_BM.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\z002m07j\git\repository\RTOS_II\DRIVER_BM\STM32F401RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="DRIVER_BM.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+C:/ST/STM32CubeIDE_1.12.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.11.3.rel1.win32_1.1.100.202309141235/tools/bin/../lib/gcc/arm-none-eabi/11.3.1/../../../../arm-none-eabi/bin/ld.exe: ./Core/Src/main.o: in function `main':
+C:/Users/z002m07j/git/repository/RTOS_II/DRIVER_BM/Debug/../Core/Src/main.c:105: undefined reference to `HAL_delay'
+collect2.exe: error: ld returned 1 exit status
+make: *** [makefile:65: DRIVER_BM.elf] Error 1
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+19:30:01 **** Incremental Build of configuration Debug for project DRIVER_BM ****
+make -j12 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F401xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"C:/Users/z002m07j/git/repository/RTOS_II/DRIVER_BM/src/app/inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c:48:17: warning: 'dataIN' defined but not used [-Wunused-variable]
+   48 | static uint32_t dataIN[RX_BUFFER_SIZE];
+      |                 ^~~~~~
+arm-none-eabi-gcc -o "DRIVER_BM.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\z002m07j\git\repository\RTOS_II\DRIVER_BM\STM32F401RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="DRIVER_BM.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: DRIVER_BM.elf
+ 
+arm-none-eabi-size  DRIVER_BM.elf 
+arm-none-eabi-objdump -h -S DRIVER_BM.elf  > "DRIVER_BM.list"
+   text	   data	    bss	    dec	    hex	filename
+  14168	     20	   2116	  16304	   3fb0	DRIVER_BM.elf
+Finished building: default.size.stdout
+ 
+Finished building: DRIVER_BM.list
+ 
+19:30:02 **** Incremental Build of configuration Debug for project DRIVER_RTOS ****
+make -j12 all 
+arm-none-eabi-size  DRIVER_RTOS.elf 
+   text	   data	    bss	    dec	    hex	filename
+  25460	     24	  20472	  45956	   b384	DRIVER_RTOS.elf
+Finished building: default.size.stdout
+ 
+19:30:09 **** Incremental Build of configuration Debug for project DRIVER_BM ****
+make -j12 all 
+arm-none-eabi-size  DRIVER_BM.elf 
+   text	   data	    bss	    dec	    hex	filename
+  14168	     20	   2116	  16304	   3fb0	DRIVER_BM.elf
+Finished building: default.size.stdout
+ 
+19:33:39 **** Incremental Build of configuration Debug for project DRIVER_BM ****
+make -j12 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F401xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"C:/Users/z002m07j/git/repository/RTOS_II/DRIVER_BM/src/app/inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c:48:17: warning: 'dataIN' defined but not used [-Wunused-variable]
+   48 | static uint32_t dataIN[RX_BUFFER_SIZE];
+      |                 ^~~~~~
+arm-none-eabi-gcc -o "DRIVER_BM.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\z002m07j\git\repository\RTOS_II\DRIVER_BM\STM32F401RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="DRIVER_BM.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: DRIVER_BM.elf
+ 
+arm-none-eabi-size  DRIVER_BM.elf 
+arm-none-eabi-objdump -h -S DRIVER_BM.elf  > "DRIVER_BM.list"
+   text	   data	    bss	    dec	    hex	filename
+  14284	     20	   2116	  16420	   4024	DRIVER_BM.elf
+Finished building: default.size.stdout
+ 
+Finished building: DRIVER_BM.list
+ 
+19:33:40 **** Incremental Build of configuration Debug for project DRIVER_RTOS ****
+make -j12 all 
+arm-none-eabi-size  DRIVER_RTOS.elf 
+   text	   data	    bss	    dec	    hex	filename
+  25460	     24	  20472	  45956	   b384	DRIVER_RTOS.elf
+Finished building: default.size.stdout
+ 
+19:33:44 **** Incremental Build of configuration Debug for project DRIVER_BM ****
+make -j12 all 
+arm-none-eabi-size  DRIVER_BM.elf 
+   text	   data	    bss	    dec	    hex	filename
+  14284	     20	   2116	  16420	   4024	DRIVER_BM.elf
+Finished building: default.size.stdout
+ 
+21:16:54 **** Incremental Build of configuration Debug for project DRIVER_BM ****
+make -j12 all 
+arm-none-eabi-size  DRIVER_BM.elf 
+   text	   data	    bss	    dec	    hex	filename
+  14284	     20	   2116	  16420	   4024	DRIVER_BM.elf
+Finished building: default.size.stdout
+ 
+21:19:53 **** Incremental Build of configuration Debug for project DRIVER_BM ****
+make -j12 all 
+arm-none-eabi-size  DRIVER_BM.elf 
+   text	   data	    bss	    dec	    hex	filename
+  14284	     20	   2116	  16420	   4024	DRIVER_BM.elf
+Finished building: default.size.stdout
+ 
+21:26:08 **** Incremental Build of configuration Debug for project DRIVER_BM ****
+make -j12 all 
+arm-none-eabi-gcc "../src/app/src/driver_i2s.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F401xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"C:/Users/z002m07j/git/repository/RTOS_II/DRIVER_BM/src/app/inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"src/app/src/driver_i2s.d" -MT"src/app/src/driver_i2s.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "src/app/src/driver_i2s.o"
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F401xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"C:/Users/z002m07j/git/repository/RTOS_II/DRIVER_BM/src/app/inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c:48:17: warning: 'dataIN' defined but not used [-Wunused-variable]
+   48 | static uint32_t dataIN[RX_BUFFER_SIZE];
+      |                 ^~~~~~
+../src/app/src/driver_i2s.c: In function 'I2S_Init':
+../src/app/src/driver_i2s.c:28:46: warning: passing argument 2 of 'HAL_I2S_Receive_IT' from incompatible pointer type [-Wincompatible-pointer-types]
+   28 |   statusInitI2S = HAL_I2S_Receive_IT(&hi2s2, buffer, len);
+      |                                              ^~~~~~
+      |                                              |
+      |                                              uint32_t * {aka long unsigned int *}
+In file included from ../Core/Inc/stm32f4xx_hal_conf.h:371,
+                 from ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h:29,
+                 from ../Core/Inc/main.h:30,
+                 from ../src/app/src/driver_i2s.c:12:
+../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_i2s.h:474:73: note: expected 'uint16_t *' {aka 'short unsigned int *'} but argument is of type 'uint32_t *' {aka 'long unsigned int *'}
+  474 | HAL_StatusTypeDef HAL_I2S_Receive_IT(I2S_HandleTypeDef *hi2s, uint16_t *pData, uint16_t Size);
+      |                                                               ~~~~~~~~~~^~~~~
+../src/app/src/driver_i2s.c:48:1: warning: control reaches end of non-void function [-Wreturn-type]
+   48 | }
+      | ^
+arm-none-eabi-gcc -o "DRIVER_BM.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\z002m07j\git\repository\RTOS_II\DRIVER_BM\STM32F401RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="DRIVER_BM.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: DRIVER_BM.elf
+ 
+arm-none-eabi-size  DRIVER_BM.elf 
+arm-none-eabi-objdump -h -S DRIVER_BM.elf  > "DRIVER_BM.list"
+   text	   data	    bss	    dec	    hex	filename
+  14304	     20	   2116	  16440	   4038	DRIVER_BM.elf
+Finished building: default.size.stdout
+ 
+Finished building: DRIVER_BM.list
+ 
+21:26:50 **** Incremental Build of configuration Debug for project DRIVER_BM ****
+make -j12 all 
+arm-none-eabi-size  DRIVER_BM.elf 
+   text	   data	    bss	    dec	    hex	filename
+  14304	     20	   2116	  16440	   4038	DRIVER_BM.elf
+Finished building: default.size.stdout
+ 

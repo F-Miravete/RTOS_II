@@ -1,0 +1,16 @@
+20:57:23 **** Incremental Build of configuration Debug for project F401_rtos2_TP_2 ****
+make -j12 all 
+arm-none-eabi-gcc -o "F401_rtos2_TP_2.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\z002m07j\git\repository\SOTR_II\F401_rtos2_TP_2\STM32F401RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="F401_rtos2_TP_2.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: F401_rtos2_TP_2.elf
+ 
+arm-none-eabi-size   F401_rtos2_TP_2.elf 
+arm-none-eabi-objdump -h -S  F401_rtos2_TP_2.elf  > "F401_rtos2_TP_2.list"
+   text	   data	    bss	    dec	    hex	filename
+  30588	    188	  21404	  52180	   cbd4	F401_rtos2_TP_2.elf
+Finished building: default.size.stdout
+ 
+Finished building: F401_rtos2_TP_2.list
+ 
+
+20:57:23 Build Finished. 0 errors, 0 warnings. (took 873ms)
+

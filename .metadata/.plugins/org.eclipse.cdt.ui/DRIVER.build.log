@@ -1,0 +1,17 @@
+11:04:24 **** Incremental Build of configuration Debug for project DRIVER ****
+make -j12 all 
+arm-none-eabi-gcc "../src/app/src/app.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F401xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"C:/Users/z002m07j/git/repository/RTOS_II/DRIVER/src/app/inc" -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS -I../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"src/app/src/app.d" -MT"src/app/src/app.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "src/app/src/app.o"
+arm-none-eabi-gcc -o "DRIVER.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\z002m07j\git\repository\RTOS_II\DRIVER\STM32F401RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="DRIVER.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: DRIVER.elf
+ 
+arm-none-eabi-size  DRIVER.elf 
+arm-none-eabi-objdump -h -S DRIVER.elf  > "DRIVER.list"
+   text	   data	    bss	    dec	    hex	filename
+  25460	     24	  20472	  45956	   b384	DRIVER.elf
+Finished building: default.size.stdout
+ 
+Finished building: DRIVER.list
+ 
+
+11:04:26 Build Finished. 0 errors, 0 warnings. (took 1s.787ms)
+

@@ -1,0 +1,10 @@
+11:25:29 **** Incremental Build of configuration Debug for project F401_rtos2_blinking ****
+make -j12 all 
+arm-none-eabi-size   F401_rtos2_blinking.elf 
+   text	   data	    bss	    dec	    hex	filename
+  25252	    188	  21268	  46708	   b674	F401_rtos2_blinking.elf
+Finished building: default.size.stdout
+ 
+
+11:25:29 Build Finished. 0 errors, 0 warnings. (took 359ms)
+

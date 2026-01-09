@@ -1,0 +1,8 @@
+../src/app/src/port.c:26:6:portI2S2_Init	8	static
+../src/app/src/port.c:56:6:portI2S2_DeInit	4	static
+../src/app/src/port.c:67:6:portI2S3_Init	8	static
+../src/app/src/port.c:96:6:portI2S3_DeInit	4	static
+../src/app/src/port.c:107:6:HAL_I2S_RxCpltCallback	16	static
+../src/app/src/port.c:119:6:HAL_I2S_TxCpltCallback	16	static
+../src/app/src/port.c:130:6:portI2S_Receive	24	static
+../src/app/src/port.c:163:6:portI2S_Transmit	24	static

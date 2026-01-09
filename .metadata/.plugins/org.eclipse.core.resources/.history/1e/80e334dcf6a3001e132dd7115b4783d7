@@ -1,0 +1,69 @@
+/*
+ * port.c
+ *
+ *  Created on: Dec 10, 2023
+ *      Author: z002m07j
+ */
+
+#include <stdint.h>
+#include <stdio.h>
+#include <stdbool.h>
+
+#include "main.h"
+#include "port.h"
+
+static hPortI2S_t portI2S;
+
+extern I2S_HandleTypeDef hi2s2;
+
+bool portI2S_Init()
+{
+  portI2S.hi2s = hi2s2;
+  portI2S.enable = true;
+  return true;
+}
+
+bool portI2S_DeInit()
+{
+  return true;
+}
+
+void HAL_I2S_TxCpltCallback(I2S_HandleTypeDef *hi2s)
+{
+  portI2S.enable = true;
+  // HAL_GPIO_WritePin(portSPI_.CE_gpio, portSPI_.CE_Pin, GPIO_PIN_RESET);
+}
+
+void portI2S_Transmit(uint32_t *pData, uint16_t len)
+{
+  if(portI2S.enable)
+  {
+	// HAL_GPIO_WritePin(portSPI_.CE_gpio, portSPI_.CE_Pin, GPIO_PIN_SET);
+	HAL_StatusTypeDef status = HAL_I2S_Transmit_IT(&hi2s2, pData, len);
+	switch(status)
+    {
+	  case HAL_OK:
+		// OK
+		portI2S.enable = false;
+	  break;
+	  case HAL_ERROR:
+		// Error
+	  break;
+	  case HAL_BUSY:
+		// Busy
+	  break;
+	  case HAL_TIMEOUT:
+		// TimeOut
+	  break;
+	  default:
+		// Unknow Error
+	  break;
+	}
+  }
+}
+
+void portI2S_Receive(void)
+{
+
+}
+

@@ -1,0 +1,10 @@
+18:07:53 **** Incremental Build of configuration Debug for project F401_rtos2_TP_2B ****
+make -j12 all 
+arm-none-eabi-size   F401_rtos2_TP_2B.elf 
+   text	   data	    bss	    dec	    hex	filename
+  30668	    188	  22676	  53532	   d11c	F401_rtos2_TP_2B.elf
+Finished building: default.size.stdout
+ 
+
+18:07:54 Build Finished. 0 errors, 0 warnings. (took 415ms)
+

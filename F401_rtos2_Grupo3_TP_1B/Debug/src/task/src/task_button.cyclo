@@ -1,0 +1,3 @@
+../src/task/src/task_button.c:69:6:task_button	4
+../src/task/src/task_button.c:99:6:green_led_state_callback_	1
+../src/task/src/task_button.c:105:6:red_led_state_callback_	1

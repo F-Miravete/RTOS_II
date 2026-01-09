@@ -1,0 +1,10 @@
+12:10:46 **** Incremental Build of configuration Debug for project controlador_ejemplo_2 ****
+make -j12 all 
+arm-none-eabi-size   controlador_ejemplo_2.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21116	    120	  19448	  40684	   9eec	controlador_ejemplo_2.elf
+Finished building: default.size.stdout
+ 
+
+12:10:46 Build Finished. 0 errors, 0 warnings. (took 354ms)
+

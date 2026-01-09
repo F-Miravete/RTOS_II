@@ -1,0 +1,4 @@
+../src/task/src/task_sys.c:23:6:task_sys	12
+../src/task/src/task_sys.c:74:13:sys_button_pressed_action	7
+../src/task/src/task_sys.c:115:13:sys_button_released_action	1
+../src/task/src/task_sys.c:120:13:sys_timeout_action	6

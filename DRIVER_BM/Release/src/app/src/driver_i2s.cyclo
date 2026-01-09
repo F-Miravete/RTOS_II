@@ -1,0 +1,6 @@
+../src/app/src/driver_i2s.c:20:6:bufferRX_Init	2
+../src/app/src/driver_i2s.c:33:6:bufferTX_Init	1
+../src/app/src/driver_i2s.c:42:6:bufferRX_GetFlagNewData	2
+../src/app/src/driver_i2s.c:52:6:bufferRX_SetFlagNewData	1
+../src/app/src/driver_i2s.c:57:6:bufferRX_Read	4
+../src/app/src/driver_i2s.c:70:6:bufferTX_Write	4

@@ -1,0 +1,10 @@
+10:56:55 **** Build of configuration Debug for project controlador_ejemplo_3 ****
+make -j12 all 
+arm-none-eabi-size  controlador_ejemplo_3.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21620	    120	  19536	  41276	   a13c	controlador_ejemplo_3.elf
+Finished building: default.size.stdout
+ 
+
+10:56:56 Build Finished. 0 errors, 0 warnings. (took 725ms)
+

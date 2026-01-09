@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;DRIVER_BM/DRIVER_RTOS.ioc&apos; to &apos;DRIVER_BM.ioc&apos;" description="Rename resource &apos;DRIVER_RTOS.ioc&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="DRIVER_RTOS.ioc" name="DRIVER_BM.ioc" stamp="1703693405434" updateReferences="true"/>
+</session>

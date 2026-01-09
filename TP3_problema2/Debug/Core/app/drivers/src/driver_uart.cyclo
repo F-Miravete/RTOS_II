@@ -1,0 +1,4 @@
+../Core/app/drivers/src/driver_uart.c:20:6:HAL_UART_RxCpltCallback	3
+../Core/app/drivers/src/driver_uart.c:36:9:uart_os_init	2
+../Core/app/drivers/src/driver_uart.c:68:9:uart_os_read	5
+../Core/app/drivers/src/driver_uart.c:97:9:uart_os_write	1

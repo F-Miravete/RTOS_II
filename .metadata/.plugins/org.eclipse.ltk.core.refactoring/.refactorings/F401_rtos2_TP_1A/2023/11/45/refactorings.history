@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;F401_rtos2_TP_1/F401_rtos2_blinking.ioc&apos; to &apos;F401_rtos2_TP_1.ioc&apos;" description="Rename resource &apos;F401_rtos2_blinking.ioc&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="F401_rtos2_blinking.ioc" name="F401_rtos2_TP_1.ioc" stamp="1699301377864" updateReferences="true"/>
+</session>
